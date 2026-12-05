@@ -1,0 +1,9 @@
+npx remotion render Jembatan out/jembatan.mp4 --gl=angle
+
+
+Terowongan
+Judul = Bagaimana Cara Membuat Terowongan Kereta Cepat Menembus Gunung?
+Deskripsi :
+Pernahkah Anda bertanya-tanya bagaimana kereta bisa melesat dengan kecepatan tinggi menembus gunung batu yang kokoh tanpa hambatan? 🚄⛰️
+
+Di video kali ini, kita akan mengupas tuntas proses luar biasa di balik pembangunan terowongan kereta cepat menembus pegunungan! Mulai dari pengeboran menggunakan mesin raksasa TBM, pemasangan struktur cincin beton tahan tekanan ekstrem, sistem ventilasi pintar, hingga pemasangan rel presisi tinggi yang membuat perjalanan aman dan nyaman
