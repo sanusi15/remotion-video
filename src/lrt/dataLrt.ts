@@ -13,9 +13,9 @@ export const LRT_SCANES: SwScane[] = [
     audio: "audio/lrt/scane_1.mp3",
     accent: "#fde047",
     parts: [
-      "Semuanya dimulai dari peta. Drone dan pemindai laser menyapu seluruh kota, lalu para perencana menarik garis rute di atas jalan yang sudah ada, supaya lahan baru nggak perlu banyak dibebaskan.",
-      "Tapi di bawah jalan itu tersembunyi pipa air dan kabel listrik. Kalau tiang dibor asal-asalan, mata bor bisa menghantam pipa, airnya menyembur, dan jalanan langsung banjir.",
-      "Makanya tanahnya dipindai dulu pakai radar khusus. Letak pipa dan kabel dipetakan, dan posisi tiang digeser supaya aman.",
+      "Semuanya dimulai dari peta. Drone memindai kota, lalu rute ditarik di atas jalan yang ada.",
+      "Tapi di bawahnya ada pipa dan kabel. Kalau dibor asal, pipa bisa pecah dan jalan banjir.",
+      "Makanya tanah dipindai radar dulu, lalu posisi tiang digeser.",
     ],
   },
   {
@@ -23,9 +23,9 @@ export const LRT_SCANES: SwScane[] = [
     audio: "audio/lrt/scane_2.mp3",
     accent: "#67e8f9",
     parts: [
-      "Rute sudah pasti, saatnya membangun jalur layang. Tiang-tiang beton dicor, lalu balok jembatan raksasa yang dibuat di pabrik diangkat dan diletakkan di atasnya satu per satu.",
-      "Tapi satu balok beratnya bisa ratusan ton. Saat diangkat tinggi-tinggi, tiupan angin bikin balok berayun, dan crane pun ikut miring, nyaris menabrak tiang.",
-      "Jadi dipakai rangka peluncur yang menopang balok dari atas, dan balok diturunkan pelan-pelan, ditahan tali penuntun di setiap ujungnya.",
+      "Tiang beton dicor, lalu balok raksasa buatan pabrik diangkat dan diletakkan di atasnya.",
+      "Tapi balok seberat ratusan ton bisa berayun tertiup angin, dan crane ikut miring",
+      "Makanya dipakai rangka peluncur dan tali penuntun, supaya balok turun pelan-pelan.",
     ],
   },
   {
@@ -33,9 +33,9 @@ export const LRT_SCANES: SwScane[] = [
     audio: "audio/lrt/scane_3.mp3",
     accent: "#fdba74",
     parts: [
-      "Di atas balok itu, rel baja dipasang di atas lantai beton dengan presisi sampai hitungan milimeter. Lalu rel listrik dan sistem sinyal dipasang di sepanjang jalur.",
-      "Tapi baja memuai kalau kena panas matahari. Rel yang terlalu rapat bisa melengkung ke samping, dan kereta yang lewat di atasnya bisa tergelincir.",
-      "Karena itu rel dilas menyambung tanpa sela, dipasang saat suhu yang pas, lalu dijepit kuat dengan pengikat, dan sambungan khusus dipasang di ujung jembatan.",
+      "Di atas balok, rel baja dipasang dengan presisi milimeter, lengkap dengan rel listrik dan sinyal.",
+      "Tapi baja memuai kena panas, dan rel bisa melengkung sampai kereta tergelincir..",
+      "Makanya rel dilas menyambung dan dijepit kuat dengan pengikat.",
     ],
   },
   {
@@ -43,9 +43,9 @@ export const LRT_SCANES: SwScane[] = [
     audio: "audio/lrt/scane_4.mp3",
     accent: "#86efac",
     parts: [
-      "Lalu bagaimana keretanya? Kereta nggak dirakit di atas jalur layang. Badannya dibuat di pabrik, dilas, dicat, dipasangi roda dan interior, lalu dibawa dengan truk khusus ke depo, dan di sanalah crane raksasa mengangkatnya ke atas rel.",
-      "Tapi satu gerbong beratnya puluhan ton dan panjangnya hampir dua puluh meter. Kalau cuma diangkat dari satu titik, gerbong bisa miring dan benturannya merusak roda dan rel.",
-      "Makanya dipakai balok pengangkat khusus dengan beberapa kait di titik yang kuat, dan gerbong diturunkan perlahan sampai rodanya pas di atas rel.",
+      "Keretanya nggak dirakit di atas. Badannya dibuat di pabrik, dibawa truk ke depo, lalu diangkat crane ke atas rel.",
+      "Tapi kalau diangkat dari satu titik, gerbong miring dan merusak roda.",
+      "Makanya dipakai balok pengangkat dengan beberapa kait.",
     ],
   },
   {
@@ -53,9 +53,9 @@ export const LRT_SCANES: SwScane[] = [
     audio: "audio/lrt/scane_5.mp3",
     accent: "#f9a8d4",
     parts: [
-      "Setelah diuji berkali-kali, kereta berjalan sendiri dari depo naik ke jalur layang, berhenti di stasiun, dan penumpang pun mulai naik. Listrik dialirkan dari rel, sementara pusat kendali memantau semuanya.",
-      "Tapi bayangkan dua kereta berada di jalur yang sama, dan jaraknya terlalu dekat. Kalau masinis telat mengerem, tabrakan nggak bisa dihindari.",
-      "Untungnya ada sistem sinyal otomatis yang terus menghitung jarak antar kereta. Begitu terlalu dekat, kereta di belakang langsung direm sendiri. Perjalanan pun selalu aman. Makin Tahu Nih!",
+      "Setelah diuji, kereta jalan sendiri dari depo naik ke jalur layang dan berhenti di stasiun.",
+      "Tapi kalau dua kereta terlalu dekat, tabrakan bisa terjadi.",
+      "Untungnya sinyal otomatis langsung mengerem kereta belakang. Makin Tahu Nih!",
     ],
   },
 ];
